@@ -1,0 +1,59 @@
+crop_id	catalogue	line	pos	reading	confidence	visual_note	crop_sha256
+C271	4028	f141_L02	13	gp	likely	closed top loop + slanted straight stem crossed horizontally	7cdc513276a0ea4f47a8bcc60719e0b52da8e08671622001ebf16844d6091818
+C272	4028	f141_L04	16	E2	sure	closed top e-loop + horizontal bar across lower stem	9f980e6133b192b871e4fd8b5cda976fd1a1b670fad702c33479163e2351e7c5
+C273	4028	f141_L05	17	67	sure	pos 17/19 between 16:60 and 18:122; 6 + single smooth reverse-C 7	e93bf9a1d02898316b4899ea508634bee3e8d580cad51c94bc373e951ecf71a3
+C274	4028	f141_L08	8	68~	sure	pos 8/19 between 7:fe and 9:T; 68 with explicit superscript tilde	ebed3d37cfa227314e6da69c7c28d59e4be38565c31a231a4f57b62ee1060428
+C275	4028	f141_L09	12	46	sure	teardrop 4-loop + horizontal base stroke into 6	8d6e82aa25b06b469a7f9148fb0acf3d58797ff857fb390be89a29fa0335a163
+C276	4028	f141_L12	6	30_	sure	open two-lobed 3 + 0 struck horizontally across both digits	44c69661fb8cf7a67cdfa354f3e6360cdc77d7185f14d1aa6550fa2e2ea1beb7
+C277	4028	f141_L12	15	FI	likely	pos 15/17 between 14:3 and 16:a_; unlooped vertical stem with horizontal bar and foot	4254050b83d414fe02230d8512aea9880becb39be2c8762f670db610afcbd3c5
+C278	4028	f141_L13	2	?	cannot tell	large ornate wide S-scroll unread sign	00efef1c4b8ff52b6b68a6b0a472789069f2b227741695539e8d490c5f3fefa6
+C279	4028	f141_L14	10	e	sure	unbarred lowercase cursive e between 79 and 85	918f0e05238a3c18d59ddc1218cc3c37890692fbc35f0802820fb96d0009c9a9
+C280	4028	f141_L16	10	E2	sure	closed top e-loop + horizontal bar across lower stem	bfa30e1d68f8cf914c17f13e8914da15c4f3fdcec1507e37a295904705b28026
+C281	4028	f141_L17	12	-	likely	f141_L17 has 17 physical sign groups for 18 base tokens; pos 12 is empty slot between ma and S	fb0d402e13eb2b23d1ba1625544c769d6246e49845eb766f898e86108207563b
+C282	4028	f142_L03	3	e	sure	unbarred lowercase cursive e between 79 and 3	86fdaf5a4ddb478a2bb5868d9b5aeb6f44f4452f069267f75e43bb29aab97fd7
+C283	4028	f142_L03	5	99	sure	open 3 + crossed 4 (34-shape = code 99)	d8691f0f7a307f46a2517669720d512d23d6b4fd8829777086305906ae328e95
+C284	4028	f142_L07	1	91	sure	closed round upper 9-loop + 1	feba5200db4f7ac0f8faba521d43f07e64a141de6705b0e326576ac272015f53
+C285	4028	f142_L07	4	94	sure	closed round upper 9-loop + crossed 4	077fca7205b8af35255d85c3d1ede6efb57fecd116e4576f55b1dd3ae158ea09
+C286	4028	f142_L07	14	97	likely	small closed upper 9-loop + single smooth reverse-C 7	ed5a6ad7baa3d0dd5f918fb033ce31fa3cbcf7e7591664def5c32c3756fd1580
+C287	4028	f142_L07	19	x_	sure	x crossed by horizontal bar at line end matching sibling x_	2b9114f38c29e2eb100c914fc36f095537349af608484c50f36485d9a95833cd
+C288	4028	f142_L08	2	?	cannot tell	large ornate wide S-scroll unread sign (same glyph as C278)	1d78991e1f74b2fa839829dda814f102569185cf877970af730db111f1c086df
+C289	4028	f142_L09	1	?	cannot tell	large ornate unread capital sign (same glyph as C070, C073, C235)	9703bc08cd11990758ca8eeb000e2219bdeb00907232e717f45e19bbce7ed9c5
+C290	4028	f142_L09	3	71	likely	single smooth reverse-C 7 + 1 under L08 descender	cbfde027dd3abf59a098cf9861ebc59fef57dec370c318558d06a1c379480495
+C291	4028	f142_L09	14	?	cannot tell	open y-top with horizontal bar across descender; ambiguous between Qb and gp	98937eb47acd878c63bc50415825055342fd9a5d71cfa1465e0fc036d8088bf0
+C292	4028	f142_L09	15	FI	likely	unlooped vertical/arched stem with horizontal mid-bar and small foot	88edf0b72bf3cdeb48db90a2bc6a8a77030ddcba024605b5b8ce943b58b9913b
+C293	4028	f142_L09	18	X	sure	unbarred pi/zhe sign between 85 and 100	feef76a7d3e018a0813302cb3f81f79b100a3f128f9de6cdafd8cff1c14cfc16
+C294	4028	f142_L10	7	37	sure	pos 7/19 between 6:61 and 8:mo; open two-lobed 3 + smooth reverse-C 7	36c9577dfe2f85f43acb995dab9dc76fa1d54e8751dc9a1965b0f6683e04f7a0
+C295	4028	f142_L10	10	?	cannot tell	pos 10/19 between 9:B6 and 11:24; large barred Z with deep lower loop (Zx unread sign)	c1a4af77840db12690b7103678ffc930975a89ee510176244a944e0d4ec22c08
+C296	4028	f142_L11	17	?	cannot tell	pos 17/20 between 16:32 and 18:92; standalone upright oval ring, ambiguous between O, OO, and 0	408bc810e946e3dc3fd7945e7ec12b05cf332e3c1383ac61fc9a0ed04a208b2f
+C297	4028	f142_L18	7	67	sure	6 + single smooth reverse-C 7	8813d66bd64ffebee0e75819c9f0bbfc416f251b5038068a8ba5da47e9442b85
+C298	4028	f142_L19	13	E2	sure	closed top e-loop + horizontal bar across lower stem	2c656278afed8ed810e21add4d6c34e61e39f2238e22cd45e91b6a19eeb0bacf
+C299	4028	f142_L20	1	73	sure	first sign at left margin of f142_L20; smooth reverse-C 7 + two-lobed 3	85fd429fb725f7b13e5dc43fdfac2bf6a5e8488d48aa0254d07914f3ffdc5592
+C300	4028	f142_L21	6	64	sure	6 + looped 4 with explicit horizontal base crossbar	be82e6ee4bdec4b8eae781e9f0cf7e5ec40389a7bb760b51159a34a52a36267d
+C301	4028	f142_L23	8	E2	sure	closed top e-loop + horizontal bar across lower stem	1a3ee95204cfc16967fa7b78131fcf5ae62e47cbd6462d04d417453ede5c97db
+C302	4028	f142_L23	17	h_	sure	tall h with horizontal crossbar through ascender	9d1d5bb864ac873d61ad632d463ae90531201b7407869441c25756818b057255
+C303	4028	f142_L24	2	mur	sure	cursive mur between mu and fe	bdb27a0fb9970fe7c587370e74e9d0d1cfed6663f9fcf13243b769e53b030866
+C304	4028	f142_L26	2	?	cannot tell	open y-top with horizontal bar across descender; ambiguous between Qb and gp	a0d32442bafe82e651720db23a9024be60948778f6c3eecdb48dfe4583348e09
+C305	4028	f142_L26	14	E	sure	open-top Greek epsilon E without closed upper loop	0bf73d7825bdcc30c10ceacc4b3a5b0a9a4ac33c11bded38b1e3df40993c470c
+C306	4028	f142_L28	4	VE	sure	tall closed oval upper loop ending in small bottom-left dot	e8029670b3dbb13095888b18cd7ea9336bab9273143fe2d85f5fe6121b2ffc34
+C307	4028	f142_L28	5	I 20	sure	two distinct physical sign groups (I followed by 20) occupying pos 5 of 18-token line	2344d2f05d55b2c85f2444f2b467feb0dba3c40963874d4a67ce3d38d07c10d2
+C308	4028	f142_L28	7	y	likely	open u-cup at x-height + curved left descender	d08d5c42abc59081fe45cdbcd40e5f9416a334d3a9265f4ae0e313bdc485be4b
+C309	4028	f143_L01	19	X	likely	x/X-like two-stroke sign at right end of f143_L01 after fa	a063b310032318e18adb136ffe446f6798608554be109c4fccf990753606e636
+C310	4028	f143_L04	3	64	sure	6 + looped 4 with explicit horizontal base crossbar	d7b371906f78bf90cbef1f6471faa7e7046c8fadab308202237e91b3f1d09845
+C311	4028	f143_L04	13	e	sure	unbarred lowercase cursive e between 79 and 83	2015ecbd22a593e0ef26646abebebaa586dbe817cbfcab3a7334116d430e6e78
+C312	4028	f143_L04	15	s	sure	short diagonal s-slash with bottom dot	83f88c67a31c2df32b36444f0e6c1dd9b166dc6d426e5f7341001adc6921fc2b
+C313	4028	f143_L04	16	I	sure	single central minim peak flaring bilaterally at base	9f42f6ca7da5f043d308e0a0898629ec7a424f56829511e96d3af3cf4078168d
+C314	4028	f143_L06	11	u	likely	two-minim cursive u between fe and mi	d380abb233afbfa9a6c2235c85719e92b83169c3eeb24b4a3f2da8b928f9c2f8
+C315	4028	f143_L07	19	E2	sure	closed top e-loop + horizontal bar across lower stem	0ebb9cb4a298a8bae9d565fc4a85b33673de16d7ce02a7d3074427043df1dd21
+C316	4028	f143_L11	10	33_	sure	3 + 3 struck horizontally across both digits	30bcdbdb1e89d6d0dc4a73249d409ea1fd9c7f52e37a1ab1a30194a04a421587
+C317	4028	f143_L11	15	64	sure	6 + looped 4 with explicit horizontal base crossbar	aa43bea542eb0b12cbe4bdee07dff332de018084b944f9239bed6893b99a1001
+C318	4028	f143_L12	18	32	sure	open two-lobed 3 + 2 at line end	9b1d4bfe4149ff7706531ccae02310a869fe685ad3e0b57370f2bcd9e14e5e1e
+C319	4028	f143_L14	6	?	cannot tell	small closed oval ring with tiny top tick; ambiguous between O, 0, and 6	bc8d6f36fc36306215b215da00ed854ec417171ccddcd380af944064f5db2400
+C320	4028	f143_L15	15	mar	sure	cursive mar between fa and 59	25b1130429710a871dde1a91afdd9ed2fd53b4680ef319200a764f083e5eb6d4
+C321	4028	f143_L16	10	E2	sure	closed top e-loop + horizontal bar across lower stem	128e19d41fe65dc928d53d706c902825da204fa9c0ce47d9f15f94c34154c12c
+C322	4028	f143_L19	16	Z	sure	pos 16/19 right between 15:TT and 17:a; cursive z with crossbar and top dot	283bc0b22916fc073518c5c244f82bbe6c33d1e192ae84f572403e31e9735d68
+C323	4028	f143_L21	10	S	sure	tall integral S curve between B6 and X	2e01ca37a4d351913e1fb969890b6419276c54079af4f75094a6aaa413f335ce
+C324	4028	f143_L24	3	99	sure	open 3 + crossed 4 (34-shape = code 99)	1a8842cfaa85f61e61f4c793a5440c57c04d8e925c08f33c790f366c0e7917e4
+C325	4028	f143_L25	7	90	sure	pos 7/18 between 6:m_ and 8:61; closed round upper 9-loop + 0	68a2b93101c24692705887d5b883ad9c17d9a26e574b90de370fdc3e4c0d4e22
+C326	4028	f144_L01	1	s	likely	short diagonal s-slash with bottom dot before T at start of f144_L01	8c482f812df6d9acfce1723da115565e3e7d47bf2851e1cc190f970d285bfe95
+C327	4028	f144_L01	5	?	cannot tell	18 physical cipher groups across f144 L01 + L02 prefix for 17 base tokens; pos 5 ambiguous blind	71dc381467929c93409e91b3e7111d67bec9dd7a5111c3672864f70c5880e8f8
+C328	4028	f144_L01	14	?	cannot tell	18 physical cipher groups across f144 L01 + L02 prefix for 17 base tokens; pos 14 ambiguous blind	d93a1830313b3fb2cd118b305df4d8b164858840fa7f187099687548caa11a32

@@ -1,0 +1,59 @@
+crop_id	catalogue	line	pos	type	old_gemini	new_claude	blind_codex_raw	blind_codex_mapped	blind_codex_conf	blind_codex_cls	glyph_pass_reading	glyph_pass_conf	glyph_pass_cls	agrees_with_codex	visual_note
+C271	4028	f141_L02	13	other	gi	Qb	g	g	sure	cannot tell	gp	likely	other	no	closed top loop + slanted straight stem crossed horizontally
+C272	4028	f141_L04	16	other	o_	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C273	4028	f141_L05	17	digit-for-digit	63	67	61	61	sure	other	67	sure	agrees-with-new	no	pos 17/19 between 16:60 and 18:122; 6 + single smooth reverse-C 7
+C274	4028	f141_L08	8	other	68	68~	68	68	sure	agrees-with-old	68~	sure	agrees-with-new	no	pos 8/19 between 7:fe and 9:T; 68 with explicit superscript tilde
+C275	4028	f141_L09	12	digit-for-digit	96	46	96	96	sure	cannot tell	46	sure	agrees-with-new	no	teardrop 4-loop + horizontal base stroke into 6
+C276	4028	f141_L12	6	other	30	30_	cross90	90_	likely	cannot tell	30_	sure	agrees-with-new	no	open two-lobed 3 + 0 struck horizontally across both digits
+C277	4028	f141_L12	15	other	F	T	t	t	likely	cannot tell	FI	likely	other	no	pos 15/17 between 14:3 and 16:a_; unlooped vertical stem with horizontal bar and foot
+C278	4028	f141_L13	2	other	S	Sx	s	s	likely	cannot tell	?	cannot tell	cannot tell	no	large ornate wide S-scroll unread sign
+C279	4028	f141_L14	10	other	o_	e	e	e	sure	cannot tell	e	sure	agrees-with-new	yes	unbarred lowercase cursive e between 79 and 85
+C280	4028	f141_L16	10	other	E	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C281	4028	f141_L17	12	other	s	-	s	s	likely	cannot tell	-	likely	agrees-with-new	no	f141_L17 has 17 physical sign groups for 18 base tokens; pos 12 is empty slot between ma and S
+C282	4028	f142_L03	3	other	o_	e	e	e	sure	cannot tell	e	sure	agrees-with-new	yes	unbarred lowercase cursive e between 79 and 3
+C283	4028	f142_L03	5	digit-for-digit	39	99	38	38	likely	other	99	sure	agrees-with-new	no	open 3 + crossed 4 (34-shape = code 99)
+C284	4028	f142_L07	1	other	92	92?	31	31	likely	cannot tell	91	sure	other	no	closed round upper 9-loop + 1
+C285	4028	f142_L07	4	digit-for-digit	99	94	29	29	likely	other	94	sure	agrees-with-new	no	closed round upper 9-loop + crossed 4
+C286	4028	f142_L07	14	digit-for-digit	33	37	93	93	likely	other	97	likely	other	no	small closed upper 9-loop + single smooth reverse-C 7
+C287	4028	f142_L07	19	other	X	x_	cross	cross	sure	cannot tell	x_	sure	agrees-with-new	no	x crossed by horizontal bar at line end matching sibling x_
+C288	4028	f142_L08	2	other	S	Sx	s	s	likely	cannot tell	?	cannot tell	cannot tell	no	large ornate wide S-scroll unread sign (same glyph as C278)
+C289	4028	f142_L09	1	other	Q	Qx	L	L	likely	cannot tell	?	cannot tell	cannot tell	no	large ornate unread capital sign (same glyph as C070, C073, C235)
+C290	4028	f142_L09	3	digit-for-digit	31	71	31	31	likely	agrees-with-old	71	likely	agrees-with-new	no	single smooth reverse-C 7 + 1 under L08 descender
+C291	4028	f142_L09	14	other	y	Qb	g	g	sure	cannot tell	?	cannot tell	cannot tell	no	open y-top with horizontal bar across descender; ambiguous between Qb and gp
+C292	4028	f142_L09	15	other	T	FI	b	b	likely	cannot tell	FI	likely	agrees-with-new	no	unlooped vertical/arched stem with horizontal mid-bar and small foot
+C293	4028	f142_L09	18	other	X	m_	cross	cross	sure	cannot tell	X	sure	agrees-with-old	no	unbarred pi/zhe sign between 85 and 100
+C294	4028	f142_L10	7	digit-for-digit	33	37	33	33	likely	agrees-with-old	37	sure	agrees-with-new	no	pos 7/19 between 6:61 and 8:mo; open two-lobed 3 + smooth reverse-C 7
+C295	4028	f142_L10	10	other	Z	Zx	#	TT	sure	cannot tell	?	cannot tell	cannot tell	no	pos 10/19 between 9:B6 and 11:24; large barred Z with deep lower loop (Zx unread sign)
+C296	4028	f142_L11	17	other	O	O_hu	0	0	likely	cannot tell	?	cannot tell	cannot tell	no	pos 17/20 between 16:32 and 18:92; standalone upright oval ring, ambiguous between O, OO, and 0
+C297	4028	f142_L18	7	digit-for-digit	63	67	61	61	sure	other	67	sure	agrees-with-new	no	6 + single smooth reverse-C 7
+C298	4028	f142_L19	13	other	E	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C299	4028	f142_L20	1	digit-for-digit	33	73	33	33	likely	agrees-with-old	73	sure	agrees-with-new	no	first sign at left margin of f142_L20; smooth reverse-C 7 + two-lobed 3
+C300	4028	f142_L21	6	digit-for-digit	69	64	62	62	sure	cannot tell	64	sure	agrees-with-new	no	6 + looped 4 with explicit horizontal base crossbar
+C301	4028	f142_L23	8	other	E	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C302	4028	f142_L23	17	other	h	h_	b	b	likely	cannot tell	h_	sure	agrees-with-new	no	tall h with horizontal crossbar through ascender
+C303	4028	f142_L24	2	other	mur	mus	mur	mur	likely	cannot tell	mur	sure	agrees-with-old	yes	cursive mur between mu and fe
+C304	4028	f142_L26	2	other	y	Qb	g	g	sure	cannot tell	?	cannot tell	cannot tell	no	open y-top with horizontal bar across descender; ambiguous between Qb and gp
+C305	4028	f142_L26	14	other	T	E	e	e	sure	cannot tell	E	sure	agrees-with-new	no	open-top Greek epsilon E without closed upper loop
+C306	4028	f142_L28	4	other	Q	VE	l	l	likely	cannot tell	VE	sure	agrees-with-new	no	tall closed oval upper loop ending in small bottom-left dot
+C307	4028	f142_L28	5	other	120	I 20	i	i	likely	cannot tell	I 20	sure	agrees-with-new	no	two distinct physical sign groups (I followed by 20) occupying pos 5 of 18-token line
+C308	4028	f142_L28	7	other	y	35	50	50	sure	cannot tell	y	likely	agrees-with-old	no	open u-cup at x-height + curved left descender
+C309	4028	f143_L01	19	other	X	Xx	21	21	likely	cannot tell	X	likely	agrees-with-old	no	x/X-like two-stroke sign at right end of f143_L01 after fa
+C310	4028	f143_L04	3	digit-for-digit	69	64	69	69	likely	cannot tell	64	sure	agrees-with-new	no	6 + looped 4 with explicit horizontal base crossbar
+C311	4028	f143_L04	13	other	o_	e	e	e	sure	cannot tell	e	sure	agrees-with-new	yes	unbarred lowercase cursive e between 79 and 83
+C312	4028	f143_L04	15	other	I	s	s	s	likely	cannot tell	s	sure	agrees-with-new	yes	short diagonal s-slash with bottom dot
+C313	4028	f143_L04	16	other	s	I	i	i	likely	cannot tell	I	sure	agrees-with-new	no	single central minim peak flaring bilaterally at base
+C314	4028	f143_L06	11	other	35	u mi	i	i	likely	cannot tell	u	likely	other	no	two-minim cursive u between fe and mi
+C315	4028	f143_L07	19	other	E	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C316	4028	f143_L11	10	other	mi	SMx	cross35	35_	likely	cannot tell	33_	sure	other	no	3 + 3 struck horizontally across both digits
+C317	4028	f143_L11	15	digit-for-digit	69	64	62	62	sure	cannot tell	64	sure	agrees-with-new	no	6 + looped 4 with explicit horizontal base crossbar
+C318	4028	f143_L12	18	digit-for-digit	29	72	92	92	likely	other	32	sure	other	no	open two-lobed 3 + 2 at line end
+C319	4028	f143_L14	6	other	O	O_hu	0	0	likely	cannot tell	?	cannot tell	cannot tell	no	small closed oval ring with tiny top tick; ambiguous between O, 0, and 6
+C320	4028	f143_L15	15	other	mas	mar	mor	mor	sure	cannot tell	mar	sure	agrees-with-new	no	cursive mar between fa and 59
+C321	4028	f143_L16	10	other	E	E2	e	e	sure	cannot tell	E2	sure	agrees-with-new	no	closed top e-loop + horizontal bar across lower stem
+C322	4028	f143_L19	16	noop	Z	Z	t	t	likely	cannot tell	Z	sure	agrees-with-new	no	pos 16/19 right between 15:TT and 17:a; cursive z with crossbar and top dot
+C323	4028	f143_L21	10	other	s	S	s	s	likely	cannot tell	S	sure	agrees-with-new	no	tall integral S curve between B6 and X
+C324	4028	f143_L24	3	digit-for-digit	39	99	39	39	likely	agrees-with-old	99	sure	agrees-with-new	no	open 3 + crossed 4 (34-shape = code 99)
+C325	4028	f143_L25	7	other	fa	30	90	90	likely	cannot tell	90	sure	other	yes	pos 7/18 between 6:m_ and 8:61; closed round upper 9-loop + 0
+C326	4028	f144_L01	1	other	Z	s Z	s	s	likely	cannot tell	s	likely	other	yes	short diagonal s-slash with bottom dot before T at start of f144_L01
+C327	4028	f144_L01	5	digit-for-digit	93	97	en	en	sure	cannot tell	?	cannot tell	cannot tell	no	18 physical cipher groups across f144 L01 + L02 prefix for 17 base tokens; pos 5 ambiguous blind
+C328	4028	f144_L01	14	other	mar	mer	cross	cross	sure	cannot tell	?	cannot tell	cannot tell	no	18 physical cipher groups across f144 L01 + L02 prefix for 17 base tokens; pos 14 ambiguous blind
