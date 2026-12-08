@@ -6,7 +6,7 @@ The letter discusses the siege of Limburg, the death of Ambassador Lockhart foll
 
 Archivo Histórico Nacional, Diversos-Colecciones 50, N.2, PARES 3528993 frames 140–144 (cipher 141–144). [PARES description](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3528993) · [Catalogue 4028](https://cyphersolver.com/solve/4028.html).
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24965698](https://doi.org/10.5281/zenodo.24965698) (all versions; v1.0.0 is [10.5281/zenodo.24965699](https://doi.org/10.5281/zenodo.24965699)).
 
 [Transcription](transcription.txt) · [Literal A+B decryption](decryption.txt) · [Spanish partial reading](reading_es.md) · [English translation](translation_en.md) · [Key](key.json) · [Transcription doubts](TRANSCRIPTION_DOUBTS.md) · [Word ledger](words.tsv) · [Count](count.json) · [Sources and rights](SOURCES_AND_RIGHTS.md).
 
